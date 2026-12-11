@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.CMOGG" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryDark">@color/navy</item>
+        <item name="colorAccent">@color/orange</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="Theme.CMOGG.Splash" parent="Theme.CMOGG">
+        <item name="android:windowBackground">@color/splash_teal</item>
+        <item name="android:statusBarColor">@color/splash_teal</item>
+        <item name="android:navigationBarColor">@color/splash_teal</item>
+    </style>
+
+    <style name="Theme.CMOGG.Dialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="colorAccent">@color/orange</item>
+    </style>
+
+</resources>

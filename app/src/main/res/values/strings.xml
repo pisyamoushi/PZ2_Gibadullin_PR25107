@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CMOGG</string>
+
+
+    <string name="logo_text">CMOGG</string>
+    <string name="back">Назад</string>
+    <string name="ok">ОК</string>
+    <string name="yes">ДА</string>
+    <string name="no">НЕТ</string>
+
+
+    <string name="splash_label">CMOGG</string>
+
+
+    <string name="hello">Привет!</string>
+    <string name="email_or_phone">Email или номер телефона</string>
+    <string name="hint_email">example@example.com</string>
+    <string name="password">Пароль</string>
+    <string name="forgot_password">Забыл пароль</string>
+    <string name="login">Войти</string>
+    <string name="no_account">Нет аккаунта? Регистрация</string>
+
+
+    <string name="registration">Регистрация</string>
+    <string name="name">Имя</string>
+    <string name="email">Email</string>
+    <string name="phone">Номер телефона</string>
+    <string name="phone_hint">+7(343)1236601</string>
+    <string name="birthday">Дата Рождения</string>
+    <string name="birthday_hint">DD / MM / YYYY</string>
+    <string name="terms">Продолжая, вы соглашаетесь с Условиями использования и Политикой конфиденциальности</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="have_account">Уже есть аккаунт? Войти</string>
+    <string name="footer_login">already have an account? log in</string>
+
+
+    <string name="hi_user">Привет, Ксюша!</string>
+    <string name="steps_title">Пройденные шаги</string>
+    <string name="steps_value">10,382</string>
+    <string name="steps_goal">из 10.000 шагов</string>
+    <string name="progress">104%</string>
+    <string name="calories">256</string>
+    <string name="calories_label">калорий сожжено</string>
+    <string name="active_time">138</string>
+    <string name="active_time_label">минут активности</string>
+    <string name="distance">5.9</string>
+    <string name="distance_label">км</string>
+    <string name="devices">Ваши устройства</string>
+    <string name="add_device">Добавить устройство</string>
+    <string name="detach_device">Отсоединить устройство</string>
+
+
+    <string name="schedule_title">11 Февраля - Сегодня</string>
+    <string name="workout_name">Тренировка Ильича Час</string>
+    <string name="workout_type">Тренировка сейчас</string>
+    <string name="manage_schedule">Управление расписанием</string>
+    <string name="workout_plan">План тренировок</string>
+    <string name="progress_control">Контроль прогресса</string>
+    <string name="ask_coach">Задать вопрос тренеру</string>
+    <string name="day_mon">пн</string>
+    <string name="day_tue">вт</string>
+    <string name="day_wed">ср</string>
+    <string name="day_thu">чт</string>
+    <string name="day_fri">пт</string>
+    <string name="day_sat">сб</string>
+
+
+    <string name="tab_day">День</string>
+    <string name="tab_week">Неделя</string>
+    <string name="tab_month">Месяц</string>
+    <string name="weight">Вес</string>
+    <string name="weight_delta">+0.5кг</string>
+    <string name="weight_value">70.5 кг</string>
+    <string name="walked">Пройдено</string>
+    <string name="walked_value">5 км</string>
+    <string name="walked_percent">50%</string>
+    <string name="done_exercises">Выполнено упражнений</string>
+    <string name="done_exercises_value">12</string>
+
+
+    <string name="face_workout">Тренировка мышц лица</string>
+    <string name="exercise_duration">длительность упражнения</string>
+    <string name="timer">00:52</string>
+    <string name="timer_start">00:00</string>
+    <string name="timer_end">01:00</string>
+    <string name="stop">Стоп</string>
+    <string name="pause">Пауза</string>
+
+
+    <string name="device_connected">устройство подключено</string>
+    <string name="stop_training">Вы уверены, что хотите остановить тренировку?</string>
+
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_workouts">Тренировки</string>
+    <string name="nav_stats">Статистика</string>
+    <string name="nav_profile">Профиль</string>
+</resources>
